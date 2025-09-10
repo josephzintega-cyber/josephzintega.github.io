@@ -1,0 +1,4 @@
+Analizador Interactivo de NIIFUna aplicación web sencilla y de una sola página para visualizar resúmenes de las Normas Internacionales de Información Financiera (NIIF).✨ CaracterísticasInterfaz Intuitiva: Diseño limpio, moderno y fácil de navegar.Búsqueda Dinámica: Filtra las normas en tiempo real mientras escribes.Diseño Responsivo: Totalmente funcional en computadoras de escritorio, tabletas y dispositivos móviles.Cero Dependencias: Construido con HTML, Tailwind CSS (vía CDN) y JavaScript puro. No requiere instalación ni compilación.🚀 UsoPara ver la aplicación, simplemente clona este repositorio y abre el archivo index.html en tu navegador web.git clone [https://github.com/tu-usuario/tu-repositorio.git](https://github.com/tu-usuario/tu-repositorio.git)
+cd tu-repositorio
+# Abre index.html en tu navegador
+También puedes desplegarla fácilmente en servicios como GitHub Pages.

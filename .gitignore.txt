@@ -1,0 +1,10 @@
+Archivos de configuración del editor y del sistema operativo
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+Archivos de dependencias (aunque este proyecto no los usa)
+node_modules/
